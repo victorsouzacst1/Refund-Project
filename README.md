@@ -1,27 +1,23 @@
 # Refund
 
-Aplicação web simples para registrar despesas e acompanhar solicitações de reembolso.
+A simple web application for recording expenses and tracking reimbursement requests.
 
-## Funcionalidades
+## Features
 
-- Cadastro de despesas com nome, categoria e valor.
-- Formatação de valores em reais (BRL).
-- Exibição do total e da quantidade de despesas.
-- Remoção de despesas da lista.
+- Add expenses with a name, category, and amount.
+- Format amounts in Brazilian reais (BRL).
+- Display the total amount and the number of expenses.
+- Remove expenses from the list.
 
-## Como executar
-
-Abra o arquivo `index.html` em um navegador. O projeto não requer instalação de dependências ou etapa de build.
-
-## Tecnologias
+## Technologies
 
 - HTML
 - CSS
 - JavaScript
 
-## Estrutura do projeto
+## Project Structure
 
-- `index.html`: estrutura da página e formulário.
-- `styles.css`: estilos e layout.
-- `scripts.js`: cadastro de despesas, formatação de valores e atualização dos totais.
-- `img/`: logotipo e ícones das categorias e ações.
+- `index.html`: page structure and form.
+- `styles.css`: styles and layout.
+- `scripts.js`: expense management, amount formatting, and total updates.
+- `img/`: logo and category and action icons.
